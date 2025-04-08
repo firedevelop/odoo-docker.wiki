@@ -1,5 +1,3 @@
-### 🛠️ Script: `restore_odoo.sh`
-
 Save this script alongside the backup script in `~/odoo-docker/`:
 
 ```bash

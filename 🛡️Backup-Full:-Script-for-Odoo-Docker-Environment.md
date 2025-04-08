@@ -1,5 +1,3 @@
-# 🛡️Full Backup Script for Odoo Docker Environment
-
 This script creates a complete backup of your Odoo setup, including:
 
 - 📦 The PostgreSQL database volume (`odoo-docker_odoo-db-data`)

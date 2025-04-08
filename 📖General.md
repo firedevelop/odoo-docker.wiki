@@ -13,10 +13,6 @@ allow your app appears on filter application on file **__manifest__.py**
 ## models folder
 logic algorithm of your module
 
-## Create Scaffold or Module Structure Demo
-```
-docker exec -it odoo-docker-web-1 python3 odoo-bin scaffold mi_modulo /mnt/extra-addons
-```
 ## Module create database table
 ![2025_04_07_20-17-09.png](images/2025_04_07_20-17-09.png)
 

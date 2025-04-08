@@ -8,7 +8,7 @@ This script creates a complete backup of your Odoo setup, including:
 
 ---
 
-### 📄 `backup_odoo.sh`
+## 📄 `backup_odoo.sh`
 
 Save this script in the root directory of your Docker project:
 
